@@ -1,0 +1,42 @@
+17:09:04 disk use: free 75919MB; base/.git 1777MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/flaghold=80 /home/runner/work/open-math-agents/open-math-agents/writer-copy.YxEzD5VU=1755 /home/runner/work/open-math-agents/open-math-agents/base=10117 
+17:19:30 disk use: free 26632MB; base/.git 1804MB; slots .git 3037MB (packs base 1, old 0=0MB private 2=12MB; loose 3178=538MB); work 1752MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=3245 /home/runner/work/open-math-agents/open-math-agents/backlog=10118 /home/runner/work/open-math-agents/open-math-agents/base=10149 
+17:23:41 budget (App token, limit 15000): core 13678, graphql 9236, queue 969, busy 31/31
+17:23:41 review disk: 16491 MB free, checkout budget 31
+17:23:42 budget pace: 65 calls/min, 20 min to reset, slots allowed 31
+17:23:46 intake: written 4 of 4
+dedicated writer credits: 0/0 acknowledged
+17:23:58 budget (App token, limit 15000): core 13648, graphql 10000, queue 952, busy 31/31
+17:23:58 review disk: 16514 MB free, checkout budget 31
+17:23:59 budget pace: 78 calls/min, 19 min to reset, slots allowed 31
+17:24:13 budget (App token, limit 15000): core 13620, graphql 9995, queue 952, busy 31/31
+17:24:14 review disk: 16550 MB free, checkout budget 31
+17:24:14 budget pace: 89 calls/min, 19 min to reset, slots allowed 31
+17:24:29 budget (App token, limit 15000): core 13614, graphql 9990, queue 952, busy 31/31
+17:24:30 review disk: 16518 MB free, checkout budget 31
+17:24:30 budget pace: 66 calls/min, 19 min to reset, slots allowed 31
+dedicated writer credits: 0/0 acknowledged
+17:24:45 budget (App token, limit 15000): core 13594, graphql 9985, queue 942, busy 31/31
+17:24:46 review disk: 16460 MB free, checkout budget 31
+17:24:47 budget pace: 69 calls/min, 19 min to reset, slots allowed 31
+17:24:59 budget (App token, limit 15000): core 13588, graphql 9985, queue 942, busy 31/31
+17:25:00 review disk: 16420 MB free, checkout budget 31
+17:25:00 budget pace: 54 calls/min, 18 min to reset, slots allowed 31
+dedicated writer credits: 0/0 acknowledged
+17:25:02 intake: written 5 of 6
+17:25:14 budget (App token, limit 15000): core 13584, graphql 9982, queue 941, busy 31/31
+17:25:15 review disk: 16399 MB free, checkout budget 31
+17:25:15 budget pace: 41 calls/min, 18 min to reset, slots allowed 31
+17:25:15 refresh: main read in the background in 63s through REST
+dedicated writer credits: 0/0 acknowledged
+17:25:29 budget (App token, limit 15000): core 13575, graphql 9978, queue 941, busy 31/31
+17:25:29 review disk: 16531 MB free, checkout budget 31
+17:25:29 budget pace: 39 calls/min, 18 min to reset, slots allowed 31
+17:25:44 budget (App token, limit 15000): core 13559, graphql 9972, queue 941, busy 31/31
+17:25:44 review disk: 16509 MB free, checkout budget 31
+17:25:44 budget pace: 47 calls/min, 18 min to reset, slots allowed 31
+17:25:50 refresh: base.lock was busy, 4 tries skipped without waiting
+dedicated writer credits: 0/0 acknowledged
+17:25:55 intake: written 1 of 2
+17:25:58 budget (App token, limit 15000): core 13554, graphql 9967, queue 937, busy 31/31
+17:25:58 review disk: 16508 MB free, checkout budget 31
+17:25:58 budget pace: 38 calls/min, 17 min to reset, slots allowed 31
